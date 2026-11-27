@@ -20,5 +20,4 @@ export const deals = [
 export const compare = [
   { title: "DeWalt 20V MAX Drill & Impact Driver Combo Kit DCK240C2", rows: [["Amazon", 129], ["Lowe's", 149]], note: "Amazon cheaper by $20. Popular Science, updated 27 Nov 2026." },
   { title: "Dyson V8 Cyclone Cordless Vacuum", rows: [["Amazon", 299], ["Dyson", 300], ["Walmart", 300]], note: "Amazon cheaper by $1. CNN Underscored vacuum deals, 27 Nov 2026." },
-  { title: "Oura Ring 5 Smart Ring, Silver (2026)", rows: [["Best Buy", 299], ["Amazon", 299]], note: "Tie. Best Buy price verified 27 Nov (DealNews); Amazon price reported 19–21 Nov." },
 ];

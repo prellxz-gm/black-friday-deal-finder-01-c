@@ -67,7 +67,7 @@ function renderHome() {
       : `<h2 style="margin-top:4px">The Top 10</h2>${rankedHTML(top10)}
          <h2>All ${all.length} deals</h2><div class="grid">${rest.map(cardHTML).join("")}</div>`}
     <h2>Same product, different store — who is cheapest?</h2>
-    <p class="sub">Three products checked at two or more stores on 27 Nov 2026. <a href="#/compare">Open the full comparison →</a></p>
+    <p class="sub">Two products checked at two or more stores on 27 Nov 2026. <a href="#/compare">Open the full comparison →</a></p>
     ${compareHTML(compare.slice(0, 1))}`;
   bindToolbar();
   const qi = document.getElementById("q");
