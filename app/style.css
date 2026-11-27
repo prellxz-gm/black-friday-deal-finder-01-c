@@ -1,0 +1,69 @@
+:root{--ink:#241a2e;--plum:#5b2a6e;--amber:#f5a623;--paper:#faf7f2;--card:#fff;--line:#e5dcd2;--mut:#6d5f73;--good:#1e7d46;--ok:#8a6d00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px}
+.top{background:var(--ink);color:#fff;padding:14px 0 10px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between}
+.brand{color:#fff;text-decoration:none;font-size:26px;font-weight:800;letter-spacing:-.5px}
+.brand .tag{display:inline-block;background:var(--amber);color:var(--ink);font-size:12px;font-weight:700;border-radius:20px;padding:2px 9px;margin-left:8px;vertical-align:3px}
+nav a{color:#e8ddf0;text-decoration:none;margin-left:16px;font-weight:600}
+nav a:hover{color:#fff;text-decoration:underline}
+.legend{color:#d9cbe2;font-size:13px;margin:8px auto 0}
+h1{font-size:24px;margin:18px 0 4px}
+h2{font-size:19px;margin:26px 0 8px}
+.sub{color:var(--mut);margin:0 0 12px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.toolbar input,.toolbar select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.toolbar input{flex:1 1 200px}
+.count{color:var(--mut);font-size:14px;margin:4px 0 10px}
+.ranked{list-style:none;margin:0;padding:0}
+.ranked li{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:6px;align-items:center}
+.rank{flex:0 0 30px;height:30px;border-radius:50%;background:var(--plum);color:#fff;font-weight:800;display:grid;place-items:center}
+.rank.t1{background:var(--amber);color:var(--ink)}
+.rbody{flex:1;min-width:0}
+.rbody h3{font-size:15px;margin:0}
+.rbody .meta{margin:2px 0 0}
+.rprice{flex:0 0 auto;text-align:right;white-space:nowrap}
+.rprice .score{margin-left:8px}
+.rprice .go{margin-left:8px;padding:5px 10px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.card h3,.ranked h3{font-size:16px;margin:0 0 4px}
+.card h3 a,.ranked h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover,.ranked h3 a:hover{text-decoration:underline}
+.meta{color:var(--mut);font-size:13px;margin:0 0 6px}
+.price{font-size:20px;font-weight:800}
+.was{color:var(--mut);text-decoration:line-through;font-weight:400;font-size:15px;margin-left:6px}
+.off{color:var(--good);font-weight:800;margin-left:6px}
+.score{font-weight:800}
+.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:20px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.badge.top{background:#ffe9a8;color:#5c4300}
+.badge.strong{background:#d8f0de;color:#14532a}
+.badge.decent{background:#e6e2f5;color:#3d2a6e}
+.badge.thin{background:#eee;color:#555}
+.parts{font-size:13px;color:var(--mut);margin:6px 0}
+.ev{font-size:13px;margin:6px 0 8px}
+.go{display:inline-block;background:var(--plum);color:#fff;text-decoration:none;font-weight:700;border-radius:8px;padding:7px 12px}
+.go:hover{background:#472052}
+.src{font-size:12px;color:var(--mut);margin:8px 0 0}
+table{width:100%;border-collapse:collapse;background:var(--card);margin-bottom:18px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;font-size:15px}
+th{background:#f1e9f4}
+tr.cheap td{background:#eef7ef;font-weight:700}
+.note{font-size:13px;color:var(--mut);margin:-8px 0 18px}
+.back{font-size:14px}
+.detail{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.detail dl{display:grid;grid-template-columns:130px 1fr;gap:4px 12px;margin:12px 0}
+.detail dt{color:var(--mut);font-size:14px}
+.detail dd{margin:0}
+.empty{color:var(--mut);padding:18px 0}
+footer{color:var(--mut);font-size:13px;padding:18px 0 28px}
+.loading{color:var(--mut);padding:30px 0}
+@media (max-width:560px){
+  h1{font-size:21px}.brand{font-size:22px}
+  .ranked li{flex-wrap:wrap}
+  .rbody{flex:1 1 100%}
+  .rprice{flex:1 1 100%;min-width:0;white-space:normal;text-align:left}
+  .rprice .go{margin:6px 0 0 0}
+  .detail dl{grid-template-columns:1fr;gap:0 0 6px}
+}
